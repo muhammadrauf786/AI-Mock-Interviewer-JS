@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Mock Interviewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="setup-screen">
+            <h1>AI Mock Interviewer</h1>
+            <p>Enter your target role to begin the 5-question technical interview.</p>
+            <input type="text" id="roleInput" placeholder="e.g. Senior React Developer">
+            <button onclick="startInterview()">Start Interview</button>
+        </div>
+
+        <div id="chat-screen" style="display: none;">
+            <div class="chat-header">
+                <h2>Interview in Progress</h2>
+                <button onclick="resetInterview()" class="danger-btn">End Interview</button>
+            </div>
+            <div id="chat-box" class="chat-box"></div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Type your answer...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
